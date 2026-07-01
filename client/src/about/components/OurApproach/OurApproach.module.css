@@ -1,0 +1,109 @@
+.approach {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #0b3b4a, #082c3a);
+  color: white;
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 1320px;
+  margin: auto;
+}
+
+/* Row */
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+  margin-bottom: 80px;
+}
+
+/* Text Box */
+.textBox {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Tag */
+.tag {
+  background: rgba(255,255,255,0.1);
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  width: fit-content;
+}
+
+/* Headings */
+.textBox h2 {
+  font-size: 48px;
+  margin: 20px 0;
+}
+
+.textBox h2 span {
+  color: #2dd4bf;
+}
+
+.textBox h3 {
+  margin-top: 20px;
+  font-size: 24px;
+}
+
+/* Paragraph */
+.textBox p {
+  color: #ccc;
+  line-height: 1.7;
+}
+
+/* Divider */
+hr {
+  border: 0;
+  height: 1px;
+  background: rgba(255,255,255,0.2);
+  margin: 20px 0;
+}
+
+/* Points (INLINE TWO) */
+.points {
+  display: flex;
+  gap: 40px;
+  margin-top: 15px;
+}
+
+.points p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Icon */
+.points svg {
+  color: #2dd4bf;
+}
+
+/* Image */
+.imageBox {
+  height: 350px;
+  background: #dfe7ef;
+  border-radius: 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+
+  .points {
+    flex-direction: column;
+  }
+
+  .textBox h2 {
+    font-size: 32px;
+  }
+}

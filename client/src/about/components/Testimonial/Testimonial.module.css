@@ -1,0 +1,168 @@
+/* ✅ SECTION */
+.testimonial {
+  padding: 100px 0;
+  background: #f8fafc;
+}
+
+/* ✅ TOP */
+.top {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.tag {
+  color: #10c7c3;
+  font-size: 14px;
+}
+
+.top h2 {
+  font-size: 36px;
+  margin: 10px 0;
+}
+
+.top h2 span {
+  color: #10c7c3;
+}
+
+.top p {
+  color: #6b7280;
+  max-width: 600px;
+  margin: auto;
+}
+
+/* ✅ CARD */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  min-height: 260px;
+
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.stars {
+  color: #10c7c3;
+}
+
+.text {
+  margin-top: 10px;
+  color: #374151;
+}
+
+/* ✅ LINE */
+.line {
+  height: 1px;
+  background: #e5e7eb;
+  margin: 20px 0;
+}
+
+/* ✅ USER */
+.user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.user h4 {
+  margin: 0;
+}
+
+.user span {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* ✅ BOTTOM */
+.bottomSection {
+  margin-top: 60px;
+
+  display: flex;
+  flex-direction: column;   /* ✅ STACK VERTICALLY */
+
+  align-items: center;      /* ✅ CENTER */
+  justify-content: center;
+
+  text-align: center;       /* ✅ CENTER TEXT */
+
+  gap: 20px;                /* ✅ spacing between rows */
+}
+
+/* LEFT */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatarSmall {
+  width: 35px;
+  height: 35px;
+  background: #d1d5db;
+  border-radius: 50%;
+}
+
+.phoneIcon {
+  width: 40px;
+  height: 40px;
+  background: #10c7c3;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.left span {
+  color: #10c7c3;
+}
+
+/* ✅ RIGHT */
+.rightRating {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  background: #10c7c3;
+  border-radius: 50%;
+}
+
+.score {
+  font-weight: bold;
+}
+
+.starsInline {
+  color: #10c7c3;
+}
+
+.review {
+  color: #6b7280;
+}
+
+/* ✅ RESPONSIVE */
+@media (max-width: 992px) {
+  .bottomSection {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .swiper {
+    padding: 0 10px;
+  }
+}

@@ -1,0 +1,40 @@
+.hero {
+  position: relative;
+
+  height: 520px;
+  margin: 30px;
+
+  border-radius: 20px;
+  overflow: hidden;
+
+  background: url("https://images.unsplash.com/photo-1532094349884-543bc11b234d") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+/* ✅ DARK OVERLAY */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(7, 48, 66, 0.65);
+}
+
+/* ✅ CONTENT */
+.content {
+  position: relative;
+  z-index: 2;
+  color: white;
+
+  padding-left: 60px;
+}
+
+/* ✅ TITLE */
+.content h1 {
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+/* ✅ TEXT */
+.content p {
+  font-size: 18px;
+}

@@ -1,0 +1,266 @@
+/* MAIN SECTION */
+.why {
+  padding: 120px 0;
+  background: linear-gradient(135deg, #0b3b4a, #073042);
+  color: white;
+}
+
+/* CONTAINER */
+.container {
+  width: 90%;
+  max-width: 1320px;
+  margin: auto;
+}
+
+/* TOP */
+.top {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.tag {
+  background: #0f4c5c;
+  padding: 6px 14px;
+  border-radius: 20px;
+  color: #10c7c3;
+  font-size: 14px;
+}
+
+.top h2 {
+  font-size: 42px;
+  margin-top: 15px;
+}
+
+.top h2 span {
+  color: #10c7c3;
+}
+
+.top p {
+  color: #cbd5f5;
+  margin-top: 10px;
+}
+
+/* ✅ GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* Positions */
+.smallImg:nth-of-type(1) {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.bigImg {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.card {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.progressCard {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.progressBarBox {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.smallImg:nth-of-type(2) {
+  grid-column: 3;
+  grid-row: 2;
+}
+
+/* ✅ IMAGES */
+.smallImg img,
+.bigImg img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 14px;
+  transition: 0.3s;
+}
+
+.bigImg img {
+  height: 100%;
+}
+
+.smallImg img:hover,
+.bigImg img:hover {
+  transform: scale(1.05);
+}
+
+/* ✅ CARD */
+.card {
+  background: #214b60;
+  border-radius: 16px;
+  padding: 30px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  gap: 15px;
+}
+
+.icon {
+  font-size: 30px;
+  color: #10c7c3;
+}
+
+.card h2 {
+  font-size: 42px;
+}
+
+.card p {
+  color: #cbd5f5;
+}
+
+/* ✅ PROGRESS CIRCLE */
+.progressCard {
+  background: #214b60;
+  padding: 20px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.circle {
+  width: 80px;
+  height: 80px;
+
+  border: 6px solid #10c7c3;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: auto;
+  margin-bottom: 10px;
+}
+
+/* ✅ PROGRESS BAR */
+.progressBarBox {
+  background: #214b60;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+.label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.bar {
+  width: 100%;
+  height: 8px;
+  background: #375f70;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.fill {
+  width: 90%;
+  height: 100%;
+  background: #10c7c3;
+  border-radius: 10px;
+}
+
+/* ✅ ✅ ✅ FIXED CTA (MAIN ISSUE HERE) */
+
+.cta {
+  margin-top: 60px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;   /* ✅ CENTER EVERYTHING */
+  text-align: center;   /* ✅ CENTER TEXT */
+
+  gap: 15px;
+}
+
+
+/* LEFT PART */
+.ctaLeft {
+  display: flex;
+  align-items: center;
+  justify-content: center;   /* ✅ center content horizontally */
+
+  gap: 10px;
+}
+.avatar {
+  width: 35px;
+  height: 35px;
+  background: #ddd;
+  border-radius: 50%;
+}
+
+.phoneIcon {
+  width: 35px;
+  height: 35px;
+
+  background: #10c7c3;
+  color: #08233b;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+}
+
+.ctaLeft p {
+  color: #cbd5f5;
+}
+
+.ctaLeft span {
+  color: #10c7c3;
+  font-weight: 600;
+}
+
+/* ✅ RIGHT PART (NOW SECOND LINE) */
+
+.rating {
+  display: flex;
+  align-items: center;
+  justify-content: center;   /* ✅ CENTER */
+
+  gap: 10px;
+}
+
+.score {
+  font-weight: bold;
+}
+
+.stars {
+  color: #10c7c3;
+}
+
+.review {
+  color: #cbd5f5;
+}
+
+/* ✅ RESPONSIVE */
+@media (max-width: 992px) {
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .top h2 {
+    font-size: 30px;
+  }
+
+  .cta {
+    align-items: flex-start;
+  }
+}

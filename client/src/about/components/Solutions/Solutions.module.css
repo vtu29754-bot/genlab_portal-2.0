@@ -1,0 +1,162 @@
+.solutions {
+  padding: 120px 0;
+  background: #f9fafb;
+}
+
+.container {
+  width: 90%;
+  max-width: 1320px;
+  margin: auto;
+}
+
+/* ✅ CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+
+  min-height: 360px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+}
+
+/* ICON */
+.icon {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(90deg, #10c7c3, #2dd4bf);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  border-radius: 50%;
+
+  font-size: 20px;
+}
+
+/* TITLE */
+.card h3 {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #08233b;
+}
+
+/* LINE */
+.line {
+  height: 1px;
+  background: #e5e7eb;
+  margin: 20px 0;
+}
+
+/* TEXT */
+.card p {
+  color: #6b7280;
+}
+
+/* NUMBER */
+.card h2 {
+  font-size: 36px;
+  color: #08233b;
+  margin-top: 20px;
+}
+
+/* LABEL */
+.card span {
+  color: #6b7280;
+}
+
+/* ✅ CTA */
+.bottomSection {
+  margin-top: 50px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  flex-wrap: wrap;
+}
+
+/* LEFT */
+.left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  background: #ddd;
+  border-radius: 50%;
+}
+
+.phoneIcon {
+  width: 35px;
+  height: 35px;
+
+  background: #10c7c3;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+}
+
+.left p {
+  font-size: 15px;
+  color: #4b5563;
+}
+
+.left span {
+  color: #10c7c3;
+  font-weight: 600;
+}
+
+/* ✅ RIGHT (FIXED INLINE) */
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.score {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.stars {
+  color: #10c7c3;
+  font-size: 14px;
+}
+
+.review {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* MOBILE */
+@media (max-width: 992px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .bottomSection {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}

@@ -1,0 +1,160 @@
+/* ✅ FOOTER */
+.footer {
+  position: relative;
+  padding: 90px 0 30px;
+  background: linear-gradient(135deg, #073042, #0b3b4a);
+  color: white;
+  overflow: hidden;
+}
+
+/* ✅ BACKGROUND PATTERN */
+.footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: radial-gradient(#ffffff22 1px, transparent 1px);
+  background-size: 40px 40px;
+
+  opacity: 0.2;
+}
+
+/* ✅ CONTAINER */
+.container {
+  width: 90%;
+  max-width: 1300px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+
+  position: relative;
+  z-index: 2;
+}
+
+/* ✅ COLUMN */
+.col h4 {
+  margin-bottom: 15px;
+}
+
+/* ✅ LOGO */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.logoIcon {
+  width: 45px;
+  height: 45px;
+
+  background: #10c7c3;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ✅ TEXT */
+.col p {
+  color: #cbd5f5;
+  line-height: 1.6;
+}
+
+/* ✅ LINKS */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  color: #cbd5f5;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+/* ✅ SOCIAL ICONS */
+.socials {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+}
+
+.socials span {
+  width: 40px;
+  height: 40px;
+
+  border: 1px solid #cbd5f5;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: 0.3s;
+}
+
+.socials span:hover {
+  background: #10c7c3;
+  border-color: #10c7c3;
+}
+
+/* ✅ MAP IMAGE */
+.map img {
+  width: 100%;
+  opacity: 0.6;
+}
+
+/* ✅ CONTACT ROW */
+.contactRow {
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 1px solid #1e4b5c;
+
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+
+  color: #cbd5f5;
+  position: relative;
+  z-index: 2;
+}
+
+.contactRow div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ✅ COPYRIGHT */
+.copy {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #1e4b5c;
+
+  text-align: center;
+  color: #cbd5f5;
+
+  position: relative;
+  z-index: 2;
+}
+
+/* ✅ RESPONSIVE */
+@media (max-width: 992px) {
+
+  .container {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .contactRow {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}

@@ -1,0 +1,150 @@
+/* ✅ SECTION */
+.team {
+  padding: 120px 0;
+  background: linear-gradient(135deg, #0b3b4a, #073042);
+}
+
+/* ✅ CONTAINER */
+.container {
+  width: 90%;
+  max-width: 1300px;
+  margin: auto;
+}
+
+/* ✅ TOP */
+.top {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.tag {
+  color: #10c7c3;
+  font-size: 14px;
+}
+
+.top h2 {
+  font-size: 42px;
+  color: white;
+}
+
+.top h2 span {
+  color: #10c7c3;
+}
+
+/* ✅ GRID */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* ✅ CARD */
+.card {
+  position: relative;
+  background: #1e4b5c;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+/* ✅ IMAGE */
+.image {
+  height: 260px;
+}
+
+.image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ✅ INFO */
+.info {
+  padding: 20px;
+  color: white;
+}
+
+.info h3 {
+  font-size: 18px;
+}
+
+.info p {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* ✅ SHARE BUTTON */
+.share {
+  position: absolute;
+  right: 15px;
+  bottom: 90px;
+
+  width: 40px;
+  height: 40px;
+
+  background: #10c7c3;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 2;
+}
+
+/* ✅ SOCIAL ICONS (HIDDEN INITIALLY) */
+.socials {
+  position: absolute;
+  right: 15px;
+  bottom: 140px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.3s ease;
+}
+
+/* ✅ SOCIAL ICON style */
+.socials span {
+  width: 35px;
+  height: 35px;
+
+  background: white;
+  color: #08233b;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ✅ HOVER EFFECT (MAIN LOGIC) */
+.card:hover .socials {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ✅ RESPONSIVE */
+@media (max-width: 992px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.bottom {
+  margin-top: 60px;
+
+  display: flex;
+  justify-content: center;   /* ✅ CENTER */
+  align-items: center;
+
+  gap: 15px;
+
+  color: white;
+  text-align: center;
+}

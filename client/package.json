@@ -1,0 +1,23 @@
+{
+  "name": "donation-client",
+  "version": "1.0.0",
+  "description": "React 19 frontend for Medical Trust Donation Portal",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "react-icons": "^5.7.0",
+    "react-router-dom": "^7.5.3",
+    "swiper": "^14.0.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.8"
+  },
+  "notes": "If react@19.2.7 is not found on npm, change to ^19.0.0"
+}

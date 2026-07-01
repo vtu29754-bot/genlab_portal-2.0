@@ -1,0 +1,219 @@
+/* SECTION */
+.tech {
+  padding: 120px 0;
+  background: #f9fafb;
+}
+
+/* CONTAINER */
+.container {
+  width: 90%;
+  max-width: 1320px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+/* LEFT */
+.left {
+  position: relative;
+}
+
+/* IMAGE */
+.image {
+  height: 550px;
+  background: #dfe7ef;
+  border-radius: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* OVERLAY CARD */
+.overlayCard {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+
+  width: 280px;
+  padding: 22px;
+
+  background: white;
+  border-radius: 20px;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.overlayCard h4 {
+  margin-bottom: 10px;
+  color: #08233b;
+}
+
+.overlayCard p {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* RIGHT */
+.tag {
+  background: #e6f7f6;
+  color: #10c7c3;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.right h2 {
+  font-size: 48px;
+  margin-top: 15px;
+  color: #08233b;
+  line-height: 1.2;
+}
+
+.right h2 span {
+  color: #10c7c3;
+}
+
+.right p {
+  margin-top: 10px;
+  color: #6b7280;
+  line-height: 1.7;
+}
+
+/* ✅ CIRCLES */
+.circles {
+  display: flex;
+  gap: 35px;
+  margin-top: 30px;
+}
+
+/* wrapper */
+.circleItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* circle */
+.circle {
+  width: 110px;
+  height: 110px;
+
+  border-radius: 50%;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* progress ring */
+.circle::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  padding: 6px;
+
+  background: conic-gradient(#10c7c3 0% 85%, #e5e7eb 85%);
+
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+/* percent */
+.circle span {
+  font-size: 20px;
+  font-weight: 700;
+  color: #08233b;
+}
+
+/* ✅ label OUTSIDE */
+.circleItem p {
+  margin-top: 10px;
+  font-size: 15px;
+  color: #08233b;
+  text-align: center;
+}
+
+/* CTA */
+.bottom {
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+/* button */
+.btn {
+  background: linear-gradient(90deg, #10c7c3, #2dd4bf);
+  color: white;
+
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: none;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  cursor: pointer;
+}
+
+.btn svg {
+  background: white;
+  color: #10c7c3;
+  border-radius: 50%;
+  padding: 5px;
+}
+
+/* contact */
+.contact {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.contact svg {
+  width: 38px;
+  height: 38px;
+
+  padding: 8px;
+  border-radius: 50%;
+
+  background: #e6f7f6;
+  color: #10c7c3;
+}
+
+.contact span {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.contact h4 {
+  color: #08233b;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .circles {
+    flex-direction: column;
+  }
+
+  .bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
